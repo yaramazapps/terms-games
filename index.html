@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for this game." />
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#12131a;
+      --text:#e9e9f0;
+      --muted:#b6b7c3;
+      --line:rgba(255,255,255,.10);
+      --accent:#8ad1ff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;
+      background: radial-gradient(900px 500px at 20% 10%, rgba(138,209,255,.18), transparent 60%),
+                  radial-gradient(800px 500px at 80% 30%, rgba(255,255,255,.08), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    .wrap{max-width:860px;margin:0 auto;padding:28px 16px 44px}
+    .card{
+      background:rgba(18,19,26,.86);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:22px 18px;
+      box-shadow:0 10px 30px rgba(0,0,0,.35);
+      backdrop-filter: blur(8px);
+    }
+    h1{margin:0 0 10px;font-size:26px;letter-spacing:.2px}
+    .meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+    h2{margin:22px 0 10px;font-size:18px}
+    p{margin:10px 0;color:var(--text)}
+    ul{margin:10px 0 0 18px;color:var(--text)}
+    li{margin:6px 0}
+    .pill{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(138,209,255,.10);
+      border:1px solid rgba(138,209,255,.25);
+      color:var(--text);
+      font-size:13px;
+      margin:8px 8px 0 0;
+    }
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+    .divider{height:1px;background:var(--line);margin:18px 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: <span id="d"></span></p>
+
+      <span class="pill">No data collected</span>
+      <span class="pill">No ads</span>
+      <span class="pill">No in-app purchases</span>
+
+      <div class="divider"></div>
+
+      <h2>Summary</h2>
+      <p>
+        This game does not collect, store, share, or sell any personal data. There are no ads and no in-app purchases.
+      </p>
+
+      <h2>Information We Collect</h2>
+      <p><strong>We do not collect any information.</strong></p>
+      <ul>
+        <li>No account data</li>
+        <li>No device identifiers</li>
+        <li>No analytics</li>
+        <li>No location data</li>
+        <li>No contacts, photos, or files</li>
+      </ul>
+
+      <h2>How the Game Works</h2>
+      <p>
+        All gameplay runs locally on your device. Any progress or settings (if the game offers them) stay on your device
+        and are not sent to us.
+      </p>
+
+      <h2>Third-Party Services</h2>
+      <p>
+        This game does not integrate third-party analytics, advertising networks, or tracking SDKs.
+      </p>
+
+      <h2>Children’s Privacy</h2>
+      <p>
+        Because we do not collect any data, we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>Changes to This Policy</h2>
+      <p>
+        If we ever change how the game handles data, we will update this page with a new “Last updated” date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, you can contact us at:
+        <a href="mailto:kaanyaramaz262@icloud.com">kaanyaramaz262@icloud.com</a>
+      </p>
+
+      <p class="footer">
+        This policy is provided for transparency and clarity.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      var el = document.getElementById("d");
+      if(!el) return;
+      var dt = new Date();
+      el.textContent = dt.toISOString().slice(0,10);
+    })();
+  </script>
+</body>
+</html>
